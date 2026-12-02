@@ -10973,3 +10973,9 @@ section.resume-section .resume-section-content {
 .d-flex {
   scroll-margin-top: 3.5rem;
 }
+
+.social-icons .social-icon,
+.social-icons .social-icon:hover,
+.social-icons .social-icon:focus {
+    text-decoration: none;
+}
