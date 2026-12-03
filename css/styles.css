@@ -10981,5 +10981,10 @@ section.resume-section .resume-section-content {
 }
 
 @view-transition {
-    navigation: auto;
+    navigation: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+    @view-transition {
+        navigation: auto;
+    }
 }
