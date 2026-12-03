@@ -10979,3 +10979,7 @@ section.resume-section .resume-section-content {
 .social-icons .social-icon:focus {
     text-decoration: none;
 }
+
+@view-transition {
+    navigation: auto;
+}
