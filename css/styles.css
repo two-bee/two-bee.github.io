@@ -10995,3 +10995,9 @@ section.resume-section .resume-section-content {
 ::view-transition-new(*) {
     animation-duration: 0.1s;
 }
+
+@media (max-width: 991.98px) {
+  #sideNav .navbar-collapse {
+    margin-top: 1rem;
+  }
+}
